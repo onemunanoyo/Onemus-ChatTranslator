@@ -87,6 +87,12 @@ public class TranslateCommand {
                 client.gui.setScreen(new ChatScreen(input, false));
                 return;
             }
+            if (translated.equals(I18n.getString("translatormod.command.trt.waiting"))) {
+                if (config.showWaitMessage) {
+                    sendMsg(ctx, I18n.getString("translatormod.command.wait"));
+                }
+                return;
+            }
             // エラー系
             if (translated.startsWith(TranslationHandler.ERR_SENTINEL)) {
                 String errorMsg = translated.substring(TranslationHandler.ERR_SENTINEL.length());
