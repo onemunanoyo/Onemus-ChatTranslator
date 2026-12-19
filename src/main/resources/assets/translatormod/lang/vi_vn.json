@@ -1,6 +1,6 @@
 {
   "key.translatormod.open_gui": "Mở cài đặt trình dịch",
-  "key.category.translatormod": "Trình dịch Chat",
+  "key.category.translatormod.general": "Trình dịch Chat",
   "translatormod.title": "Cài đặt ChatTranslator",
   "translatormod.tab.basic": "Cài đặt cơ bản",
   "translatormod.tab.rules": "Quy tắc",

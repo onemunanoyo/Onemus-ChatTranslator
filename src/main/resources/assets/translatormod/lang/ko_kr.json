@@ -1,6 +1,6 @@
 {
   "key.translatormod.open_gui": "번역 설정 열기",
-  "key.category.translatormod": "채팅 번역기",
+  "key.category.translatormod.general": "채팅 번역기",
   "translatormod.title": "ChatTranslator 설정",
   "translatormod.tab.basic": "기본 설정",
   "translatormod.tab.rules": "번역 규칙",

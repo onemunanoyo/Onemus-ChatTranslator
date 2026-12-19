@@ -1,6 +1,6 @@
 {
   "key.translatormod.open_gui": "打开翻译设置",
-  "key.category.translatormod": "聊天翻译",
+  "key.category.translatormod.general": "聊天翻译",
   "translatormod.title": "ChatTranslator 设置",
   "translatormod.tab.basic": "基本设置",
   "translatormod.tab.rules": "翻译规则",

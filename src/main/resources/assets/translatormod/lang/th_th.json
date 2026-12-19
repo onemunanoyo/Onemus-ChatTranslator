@@ -1,6 +1,6 @@
 {
   "key.translatormod.open_gui": "เปิดการตั้งค่าการแปล",
-  "key.category.translatormod": "ตัวแปลแชท",
+  "key.category.translatormod.general": "ตัวแปลแชท",
   "translatormod.title": "ตั้งค่า ChatTranslator",
   "translatormod.tab.basic": "การตั้งค่าพื้นฐาน",
   "translatormod.tab.rules": "กฎการแปล",

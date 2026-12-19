@@ -1,6 +1,6 @@
 {
   "key.translatormod.open_gui": "翻訳設定を開く",
-  "key.category.translatormod": "チャット翻訳",
+  "key.category.translatormod.general": "チャット翻訳",
   "translatormod.title": "ChatTranslator 設定",
   "translatormod.tab.basic": "基本設定",
   "translatormod.tab.rules": "翻訳ルール",

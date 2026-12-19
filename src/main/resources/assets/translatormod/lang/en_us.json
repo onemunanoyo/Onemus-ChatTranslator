@@ -1,6 +1,6 @@
 {
   "key.translatormod.open_gui": "Open Translator Settings",
-  "key.category.translatormod": "Chat Translator",
+  "key.category.translatormod.general": "ChatTranslator",
   "translatormod.title": "ChatTranslator Settings",
   "translatormod.tab.basic": "Basic Settings",
   "translatormod.tab.rules": "Rules",
