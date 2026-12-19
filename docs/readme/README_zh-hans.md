@@ -1,8 +1,8 @@
-# ChatTranslator — Minecraft 26.3 (Fabric)
+# ChatTranslator — Minecraft 26.4 (Fabric)
 
 使用 DeepL 翻译 Minecraft 聊天与物品提示的客户端模组。
 
-此分支适用于 Minecraft 26.3 和 Fabric。
+此分支适用于 Minecraft 26.4 和 Fabric。
 
 [English](../../README.md) · [日本語](README_ja.md) · [简体中文](README_zh-hans.md) · [한국어](README_ko.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Português (Brasil)](README_pt-br.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md)
 

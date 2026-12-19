@@ -1,8 +1,8 @@
-# ChatTranslator — Minecraft 26.3 (Fabric)
+# ChatTranslator — Minecraft 26.4 (Fabric)
 
 ม็อดฝั่งไคลเอนต์ที่ใช้ DeepL แปลแชตและคำอธิบายไอเทมใน Minecraft
 
-สาขานี้รองรับ Minecraft 26.3 และ Fabric
+สาขานี้รองรับ Minecraft 26.4 และ Fabric
 
 [English](../../README.md) · [日本語](README_ja.md) · [简体中文](README_zh-hans.md) · [한국어](README_ko.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Português (Brasil)](README_pt-br.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md)
 

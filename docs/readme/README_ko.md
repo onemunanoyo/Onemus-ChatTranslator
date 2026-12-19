@@ -1,8 +1,8 @@
-# ChatTranslator — Minecraft 26.3 (Fabric)
+# ChatTranslator — Minecraft 26.4 (Fabric)
 
 DeepL을 사용해 Minecraft 채팅과 아이템 툴팁을 번역하는 클라이언트 모드입니다.
 
-이 브랜치는 Minecraft 26.3 및 Fabric용입니다.
+이 브랜치는 Minecraft 26.4 및 Fabric용입니다.
 
 [English](../../README.md) · [日本語](README_ja.md) · [简体中文](README_zh-hans.md) · [한국어](README_ko.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Português (Brasil)](README_pt-br.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md)
 

@@ -131,14 +131,14 @@ public class LanguageSelectScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
+    public void extractRenderState(GuiGraphicsExtractor context) {
         // 背景を描画 (バニラのオプション画面に準拠、黒の半透明オーバーレイ)
         context.fill(0, 0, this.width, this.height, 0x88000000);
         
         // タイトル
         context.centeredText(this.font, this.title, this.width / 2, 8, 0xFFFFFFFF);
         
-        super.extractRenderState(context, mouseX, mouseY, delta);
+        super.extractRenderState(context);
     }
 
     @Override
@@ -223,7 +223,7 @@ public class LanguageSelectScreen extends Screen {
         }
 
         @Override
-        public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float partialTick) {
+        public void extractContent(GuiGraphicsExtractor graphics, boolean hovered) {
             // エントリの表示文字列を中央揃えで描画 (LayoutElementの座標を使用)
             int x = this.getContentXMiddle();
             int y = this.getContentY() + (this.getHeight() - LanguageSelectScreen.this.font.lineHeight) / 2;

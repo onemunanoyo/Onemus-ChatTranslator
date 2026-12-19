@@ -106,7 +106,7 @@ public class HypixelFilterScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
+    public void extractRenderState(GuiGraphicsExtractor context) {
         context.fill(0, 0, this.width, this.height, 0x88000000);
         context.fill(panelX, panelY, panelX + panelWidth, panelY + panelHeight, 0xCC000000);
         context.fill(panelX, panelY, panelX + panelWidth, panelY + 1, 0xFF555555);
@@ -122,7 +122,7 @@ public class HypixelFilterScreen extends Screen {
             context.fill(contentX, overlayY, contentX + contentWidth, overlayBottom, 0x88000000);
         }
 
-        super.extractRenderState(context, mouseX, mouseY, delta);
+        super.extractRenderState(context);
     }
 
     @Override

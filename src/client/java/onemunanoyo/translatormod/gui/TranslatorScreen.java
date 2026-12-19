@@ -414,7 +414,9 @@ public class TranslatorScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
+    public void extractRenderState(GuiGraphicsExtractor context) {
+        int mouseX = context.mouseX();
+        int mouseY = context.mouseY();
         context.fill(0, 0, this.width, this.height, 0x88000000);
         context.fill(panelX, panelY, panelX + panelWidth, panelY + panelHeight, 0xCC000000);
         context.fill(panelX, panelY, panelX + panelWidth, panelY + 1, 0xFF555555);
@@ -433,7 +435,7 @@ public class TranslatorScreen extends Screen {
                         contentX, ignoreWordField.getY() - this.font.lineHeight - 2, 0xFFAAAAAA, true);
         }
 
-        super.extractRenderState(context, mouseX, mouseY, delta);
+        super.extractRenderState(context);
 
         if (currentTab == Tab.BASIC && usageButton != null) {
             usageButton.setMessage(getUsageButtonText());

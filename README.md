@@ -1,8 +1,8 @@
-# ChatTranslator — Minecraft 26.3 (Fabric)
+# ChatTranslator — Minecraft 26.4 (Fabric)
 
 Client-side Minecraft mod for chat and item tooltip translation with DeepL.
 
-This branch targets Minecraft 26.3 with Fabric.
+This branch targets Minecraft 26.4 with Fabric.
 
 [English](README.md) · [日本語](docs/readme/README_ja.md) · [简体中文](docs/readme/README_zh-hans.md) · [한국어](docs/readme/README_ko.md) · [Deutsch](docs/readme/README_de.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Português (Brasil)](docs/readme/README_pt-br.md) · [Tiếng Việt](docs/readme/README_vi.md) · [ไทย](docs/readme/README_th.md)
 
